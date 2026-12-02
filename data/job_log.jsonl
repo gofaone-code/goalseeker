@@ -121,3 +121,8 @@
 {"at": "2026-12-01T06:59:38Z", "counts": {"already_final": 395, "awaiting_result": 12, "finished": 0, "voided": 0}, "job": "update_results", "message": null, "status": "ok"}
 {"at": "2026-12-01T06:59:38Z", "counts": {"already_settled": 136, "awaiting_result": 3, "settled_lost": 0, "settled_void": 0, "settled_won": 0}, "job": "settle_results", "message": null, "status": "ok"}
 {"at": "2026-12-01T06:59:38Z", "counts": {"fit_errors": 0, "fits_computed": 0, "fits_reused": 0, "fixtures_processed": 0, "picks_created": 0}, "job": "generate_picks", "message": null, "status": "ok"}
+{"at": "2026-12-02T08:03:41Z", "counts": {"cached_final": 88, "downloaded": 6, "errors": 0, "not_published": 0, "rows": 2854, "unchanged": 16}, "job": "sync_history", "message": null, "status": "ok"}
+{"at": "2026-12-02T08:03:41Z", "counts": {"fixtures_created": 17, "fixtures_unchanged": 0, "fixtures_updated": 0, "fixtures_without_prices": 0, "inactive_league": 0, "odds_rows_added": 595, "odds_rows_unchanged": 0, "outside_window": 26}, "job": "sync_fixtures_odds", "message": null, "status": "ok"}
+{"at": "2026-12-02T08:03:41Z", "counts": {"already_final": 395, "awaiting_result": 1, "finished": 9, "voided": 2}, "job": "update_results", "message": null, "status": "ok"}
+{"at": "2026-12-02T08:03:41Z", "counts": {"already_settled": 136, "awaiting_result": 0, "settled_lost": 1, "settled_void": 1, "settled_won": 1}, "job": "settle_results", "message": null, "status": "ok"}
+{"at": "2026-12-02T08:03:41Z", "counts": {"fit_errors": 0, "fits_computed": 3, "fits_reused": 0, "fixtures_processed": 17, "picks_created": 3, "reason_no_edge": 5, "reason_pick": 3, "reason_prob_below_floor": 9}, "job": "generate_picks", "message": null, "status": "ok"}
