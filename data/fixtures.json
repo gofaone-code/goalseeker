@@ -5754,7 +5754,7 @@
   "ft_home": null,
   "home": "Crewe",
   "kickoff_utc": "2026-12-17T20:00:00Z",
-  "last_seen": "2026-12-16T07:43:41Z",
+  "last_seen": "2026-12-16T19:57:02Z",
   "league": "League Two",
   "source": "football-data.co.uk",
   "status": "scheduled",
@@ -8543,7 +8543,7 @@
   "ft_home": null,
   "home": "Atromitos",
   "kickoff_utc": "2026-12-16T17:00:00Z",
-  "last_seen": "2026-12-16T07:43:41Z",
+  "last_seen": "2026-12-16T19:57:02Z",
   "league": "Super League",
   "source": "football-data.co.uk",
   "status": "scheduled",
@@ -10822,9 +10822,11 @@
   "kickoff_utc": "2026-12-06T15:45:00Z",
   "last_seen": "2026-12-06T13:39:09Z",
   "league": "Eredivisie",
+  "result_seen_at": "2026-12-16T19:57:02Z",
   "source": "football-data.co.uk",
-  "status": "scheduled",
-  "time_known": true
+  "status": "void",
+  "time_known": true,
+  "void_reason": "no result published within 10 days of kickoff (postponed, abandoned or missing)"
  },
  "N1-20261206-go-ahead-eagles-twente": {
   "away": "Twente",
