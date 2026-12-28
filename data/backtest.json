@@ -2,153 +2,153 @@
  "breakdowns": {
   "confidence": [
    {
-    "avg_clv": 0.00463,
+    "avg_clv": 0.00458,
     "avg_edge": 0.07079,
-    "avg_odds": 1.95127,
-    "clv_beat_close_share": 0.46154,
-    "clv_n": 1261,
-    "expected_wins": 714.11811,
+    "avg_odds": 1.95147,
+    "clv_beat_close_share": 0.46117,
+    "clv_n": 1262,
+    "expected_wins": 714.62031,
     "hidden": false,
-    "hit_rate": 0.50278,
-    "kelly_profit_units": -116.4255,
+    "hit_rate": 0.50238,
+    "kelly_profit_units": -117.738,
     "key": "Medium",
-    "level_profit_units": -50.238,
+    "level_profit_units": -51.238,
     "longest_losing_streak": 9,
-    "losses": 627,
+    "losses": 628,
     "max_drawdown_level_units": 70.867,
-    "n": 1261,
-    "roi_kelly": -0.04333,
-    "roi_level": -0.03984,
-    "staked_units": 2687.25,
+    "n": 1262,
+    "roi_kelly": -0.04379,
+    "roi_level": -0.0406,
+    "staked_units": 2689.0,
     "wins": 634
    },
    {
-    "avg_clv": -0.00475,
+    "avg_clv": -0.00465,
     "avg_edge": 0.05237,
-    "avg_odds": 1.84483,
-    "clv_beat_close_share": 0.3874,
-    "clv_n": 1159,
-    "expected_wins": 663.69829,
+    "avg_odds": 1.84427,
+    "clv_beat_close_share": 0.38879,
+    "clv_n": 1160,
+    "expected_wins": 664.48772,
     "hidden": false,
-    "hit_rate": 0.5151,
-    "kelly_profit_units": -77.3225,
+    "hit_rate": 0.51552,
+    "kelly_profit_units": -75.95325,
     "key": "Low",
-    "level_profit_units": -83.4455,
+    "level_profit_units": -82.866,
     "longest_losing_streak": 11,
     "losses": 562,
-    "max_drawdown_level_units": 91.304,
-    "n": 1159,
-    "roi_kelly": -0.06491,
-    "roi_level": -0.072,
-    "staked_units": 1191.25,
-    "wins": 597
+    "max_drawdown_level_units": 89.7245,
+    "n": 1160,
+    "roi_kelly": -0.06371,
+    "roi_level": -0.07144,
+    "staked_units": 1192.25,
+    "wins": 598
    },
    {
-    "avg_clv": 0.01111,
+    "avg_clv": 0.01096,
     "avg_edge": 0.10813,
-    "avg_odds": 2.10483,
-    "clv_beat_close_share": 0.49763,
-    "clv_n": 633,
-    "expected_wins": 360.5482,
+    "avg_odds": 2.10501,
+    "clv_beat_close_share": 0.49765,
+    "clv_n": 637,
+    "expected_wins": 362.79848,
     "hidden": false,
-    "hit_rate": 0.45972,
-    "kelly_profit_units": -95.41925,
+    "hit_rate": 0.46154,
+    "kelly_profit_units": -89.00025,
     "key": "High",
-    "level_profit_units": -35.2335,
+    "level_profit_units": -33.0105,
     "longest_losing_streak": 9,
-    "losses": 342,
+    "losses": 343,
     "max_drawdown_level_units": 50.11,
-    "n": 633,
-    "roi_kelly": -0.05085,
-    "roi_level": -0.05566,
-    "staked_units": 1876.5,
-    "wins": 291
+    "n": 637,
+    "roi_kelly": -0.04712,
+    "roi_level": -0.05182,
+    "staked_units": 1888.75,
+    "wins": 294
    }
   ],
   "edge": [
    {
-    "avg_clv": 0.00115,
-    "avg_edge": 0.04952,
-    "avg_odds": 1.86606,
-    "clv_beat_close_share": 0.43267,
-    "clv_n": 1255,
-    "expected_wins": 710.89692,
+    "avg_clv": 0.00123,
+    "avg_edge": 0.04951,
+    "avg_odds": 1.86552,
+    "clv_beat_close_share": 0.43392,
+    "clv_n": 1256,
+    "expected_wins": 711.68542,
     "hidden": false,
-    "hit_rate": 0.51315,
-    "kelly_profit_units": -72.81575,
+    "hit_rate": 0.51354,
+    "kelly_profit_units": -71.4465,
     "key": "4-6%",
-    "level_profit_units": -76.753,
+    "level_profit_units": -76.1735,
     "longest_losing_streak": 6,
     "losses": 611,
-    "max_drawdown_level_units": 85.8665,
-    "n": 1255,
-    "roi_kelly": -0.0557,
-    "roi_level": -0.06116,
-    "staked_units": 1307.25,
-    "wins": 644
+    "max_drawdown_level_units": 84.287,
+    "n": 1256,
+    "roi_kelly": -0.05461,
+    "roi_level": -0.06065,
+    "staked_units": 1308.25,
+    "wins": 645
    },
    {
-    "avg_clv": 0.00244,
-    "avg_edge": 0.06896,
-    "avg_odds": 1.91971,
-    "clv_beat_close_share": 0.44107,
-    "clv_n": 857,
-    "expected_wins": 490.17535,
+    "avg_clv": 0.00237,
+    "avg_edge": 0.06897,
+    "avg_odds": 1.92003,
+    "clv_beat_close_share": 0.44056,
+    "clv_n": 858,
+    "expected_wins": 490.6788,
     "hidden": false,
-    "hit_rate": 0.50992,
-    "kelly_profit_units": -68.33063,
+    "hit_rate": 0.50932,
+    "kelly_profit_units": -69.89313,
     "key": "6-8%",
-    "level_profit_units": -36.8085,
+    "level_profit_units": -37.8085,
     "longest_losing_streak": 9,
-    "losses": 420,
+    "losses": 421,
     "max_drawdown_level_units": 54.455,
-    "n": 857,
-    "roi_kelly": -0.03917,
-    "roi_level": -0.04295,
-    "staked_units": 1744.25,
+    "n": 858,
+    "roi_kelly": -0.04002,
+    "roi_level": -0.04407,
+    "staked_units": 1746.25,
     "wins": 437
    },
    {
-    "avg_clv": 0.00203,
-    "avg_edge": 0.08914,
-    "avg_odds": 2.01593,
-    "clv_beat_close_share": 0.42857,
-    "clv_n": 504,
-    "expected_wins": 286.50874,
+    "avg_clv": 0.00209,
+    "avg_edge": 0.08915,
+    "avg_odds": 2.01657,
+    "clv_beat_close_share": 0.4297,
+    "clv_n": 505,
+    "expected_wins": 287.02384,
     "hidden": false,
-    "hit_rate": 0.45238,
-    "kelly_profit_units": -150.74013,
+    "hit_rate": 0.45347,
+    "kelly_profit_units": -146.92113,
     "key": "8-10%",
-    "level_profit_units": -57.114,
+    "level_profit_units": -55.841,
     "longest_losing_streak": 9,
     "losses": 276,
     "max_drawdown_level_units": 70.827,
-    "n": 504,
-    "roi_kelly": -0.1067,
-    "roi_level": -0.11332,
-    "staked_units": 1412.75,
-    "wins": 228
+    "n": 505,
+    "roi_kelly": -0.10378,
+    "roi_level": -0.11058,
+    "staked_units": 1415.75,
+    "wins": 229
    },
    {
-    "avg_clv": 0.00645,
-    "avg_edge": 0.11953,
-    "avg_odds": 2.12346,
-    "clv_beat_close_share": 0.47826,
-    "clv_n": 437,
-    "expected_wins": 250.78358,
+    "avg_clv": 0.00621,
+    "avg_edge": 0.11948,
+    "avg_odds": 2.12305,
+    "clv_beat_close_share": 0.47727,
+    "clv_n": 440,
+    "expected_wins": 252.51845,
     "hidden": false,
-    "hit_rate": 0.48741,
-    "kelly_profit_units": 2.71925,
+    "hit_rate": 0.48864,
+    "kelly_profit_units": 5.56925,
     "key": "10-15%",
-    "level_profit_units": 1.7585,
+    "level_profit_units": 2.7085,
     "longest_losing_streak": 6,
-    "losses": 224,
+    "losses": 225,
     "max_drawdown_level_units": 19.1825,
-    "n": 437,
-    "roi_kelly": 0.00211,
-    "roi_level": 0.00402,
-    "staked_units": 1290.75,
-    "wins": 213
+    "n": 440,
+    "roi_kelly": 0.00428,
+    "roi_level": 0.00616,
+    "staked_units": 1299.75,
+    "wins": 215
    }
   ],
   "league": [
@@ -158,7 +158,7 @@
     "avg_odds": 1.94724,
     "clv_beat_close_share": 0.47059,
     "clv_n": 323,
-    "expected_wins": 182.30911,
+    "expected_wins": 182.31023,
     "hidden": false,
     "hit_rate": 0.51084,
     "kelly_profit_units": -10.12675,
@@ -174,45 +174,45 @@
     "wins": 165
    },
    {
-    "avg_clv": -0.00258,
-    "avg_edge": 0.07376,
-    "avg_odds": 1.94216,
-    "clv_beat_close_share": 0.42222,
-    "clv_n": 315,
-    "expected_wins": 180.67882,
+    "avg_clv": -0.00239,
+    "avg_edge": 0.07371,
+    "avg_odds": 1.94237,
+    "clv_beat_close_share": 0.42587,
+    "clv_n": 317,
+    "expected_wins": 181.84973,
     "hidden": false,
-    "hit_rate": 0.51111,
-    "kelly_profit_units": -38.46888,
+    "hit_rate": 0.5142,
+    "kelly_profit_units": -33.59313,
     "key": "England - League One",
-    "level_profit_units": -11.929,
+    "level_profit_units": -10.0765,
     "longest_losing_streak": 8,
     "losses": 154,
-    "max_drawdown_level_units": 28.76,
-    "n": 315,
-    "roi_kelly": -0.06207,
-    "roi_level": -0.03787,
-    "staked_units": 619.75,
-    "wins": 161
+    "max_drawdown_level_units": 28.1805,
+    "n": 317,
+    "roi_kelly": -0.05379,
+    "roi_level": -0.03179,
+    "staked_units": 624.5,
+    "wins": 163
    },
    {
-    "avg_clv": -0.00782,
-    "avg_edge": 0.08422,
-    "avg_odds": 1.95129,
-    "clv_beat_close_share": 0.32841,
-    "clv_n": 271,
-    "expected_wins": 156.56054,
+    "avg_clv": -0.00746,
+    "avg_edge": 0.08439,
+    "avg_odds": 1.95081,
+    "clv_beat_close_share": 0.33456,
+    "clv_n": 272,
+    "expected_wins": 157.24912,
     "hidden": false,
-    "hit_rate": 0.46125,
-    "kelly_profit_units": -37.26125,
+    "hit_rate": 0.45956,
+    "kelly_profit_units": -40.01125,
     "key": "England - National League",
-    "level_profit_units": -32.8855,
+    "level_profit_units": -33.8855,
     "longest_losing_streak": 6,
-    "losses": 146,
-    "max_drawdown_level_units": 40.2815,
-    "n": 271,
-    "roi_kelly": -0.06735,
-    "roi_level": -0.12135,
-    "staked_units": 553.25,
+    "losses": 147,
+    "max_drawdown_level_units": 41.2815,
+    "n": 272,
+    "roi_kelly": -0.07196,
+    "roi_level": -0.12458,
+    "staked_units": 556.0,
     "wins": 125
    },
    {
@@ -221,7 +221,7 @@
     "avg_odds": 1.98723,
     "clv_beat_close_share": 0.47431,
     "clv_n": 253,
-    "expected_wins": 141.37813,
+    "expected_wins": 141.37812,
     "hidden": false,
     "hit_rate": 0.45059,
     "kelly_profit_units": -76.65388,
@@ -263,7 +263,7 @@
     "avg_odds": 1.93292,
     "clv_beat_close_share": 0.47222,
     "clv_n": 144,
-    "expected_wins": 81.52176,
+    "expected_wins": 81.52174,
     "hidden": false,
     "hit_rate": 0.47917,
     "kelly_profit_units": -11.61513,
@@ -284,7 +284,7 @@
     "avg_odds": 1.93444,
     "clv_beat_close_share": 0.34722,
     "clv_n": 144,
-    "expected_wins": 81.91636,
+    "expected_wins": 81.91632,
     "hidden": false,
     "hit_rate": 0.47917,
     "kelly_profit_units": -28.23925,
@@ -347,7 +347,7 @@
     "avg_odds": 1.97214,
     "clv_beat_close_share": 0.54762,
     "clv_n": 126,
-    "expected_wins": 70.95539,
+    "expected_wins": 70.95541,
     "hidden": false,
     "hit_rate": 0.55556,
     "kelly_profit_units": 17.54762,
@@ -363,25 +363,25 @@
     "wins": 70
    },
    {
-    "avg_clv": -0.00555,
-    "avg_edge": 0.07964,
-    "avg_odds": 1.96383,
-    "clv_beat_close_share": 0.35514,
-    "clv_n": 107,
-    "expected_wins": 60.60313,
+    "avg_clv": -0.00614,
+    "avg_edge": 0.07995,
+    "avg_odds": 1.96417,
+    "clv_beat_close_share": 0.35185,
+    "clv_n": 108,
+    "expected_wins": 61.19012,
     "hidden": false,
-    "hit_rate": 0.59813,
-    "kelly_profit_units": 33.614,
+    "hit_rate": 0.60185,
+    "kelly_profit_units": 36.614,
     "key": "Scotland - Championship",
-    "level_profit_units": 16.787,
+    "level_profit_units": 17.787,
     "longest_losing_streak": 8,
     "losses": 43,
     "max_drawdown_level_units": 9.049,
-    "n": 107,
-    "roi_kelly": 0.16083,
-    "roi_level": 0.15689,
-    "staked_units": 209.0,
-    "wins": 64
+    "n": 108,
+    "roi_kelly": 0.17271,
+    "roi_level": 0.16469,
+    "staked_units": 212.0,
+    "wins": 65
    },
    {
     "avg_clv": 0.00052,
@@ -410,7 +410,7 @@
     "avg_odds": 1.8618,
     "clv_beat_close_share": 0.42,
     "clv_n": 100,
-    "expected_wins": 58.6795,
+    "expected_wins": 58.67954,
     "hidden": false,
     "hit_rate": 0.49,
     "kelly_profit_units": -3.77425,
@@ -426,45 +426,45 @@
     "wins": 49
    },
    {
-    "avg_clv": -0.02772,
-    "avg_edge": 0.07702,
-    "avg_odds": 1.99398,
-    "clv_beat_close_share": 0.25806,
-    "clv_n": 93,
-    "expected_wins": 51.59054,
+    "avg_clv": -0.02769,
+    "avg_edge": 0.07733,
+    "avg_odds": 1.99351,
+    "clv_beat_close_share": 0.25532,
+    "clv_n": 94,
+    "expected_wins": 52.18337,
     "hidden": false,
-    "hit_rate": 0.49462,
-    "kelly_profit_units": -6.68863,
+    "hit_rate": 0.5,
+    "kelly_profit_units": -3.83863,
     "key": "Greece - Super League",
-    "level_profit_units": -3.3825,
+    "level_profit_units": -2.4325,
     "longest_losing_streak": 5,
     "losses": 47,
     "max_drawdown_level_units": 13.635,
-    "n": 93,
-    "roi_kelly": -0.03839,
-    "roi_level": -0.03637,
-    "staked_units": 174.25,
-    "wins": 46
+    "n": 94,
+    "roi_kelly": -0.02166,
+    "roi_level": -0.02588,
+    "staked_units": 177.25,
+    "wins": 47
    },
    {
-    "avg_clv": 0.03038,
-    "avg_edge": 0.07261,
-    "avg_odds": 1.85194,
-    "clv_beat_close_share": 0.56989,
-    "clv_n": 93,
-    "expected_wins": 54.61748,
+    "avg_clv": 0.02942,
+    "avg_edge": 0.07259,
+    "avg_odds": 1.85564,
+    "clv_beat_close_share": 0.56383,
+    "clv_n": 94,
+    "expected_wins": 55.11898,
     "hidden": false,
-    "hit_rate": 0.60215,
-    "kelly_profit_units": 20.91838,
+    "hit_rate": 0.59574,
+    "kelly_profit_units": 19.41838,
     "key": "Scotland - League Two",
-    "level_profit_units": 9.0605,
+    "level_profit_units": 8.0605,
     "longest_losing_streak": 4,
-    "losses": 37,
+    "losses": 38,
     "max_drawdown_level_units": 8.16,
-    "n": 93,
-    "roi_kelly": 0.13282,
-    "roi_level": 0.09742,
-    "staked_units": 157.5,
+    "n": 94,
+    "roi_kelly": 0.12213,
+    "roi_level": 0.08575,
+    "staked_units": 159.0,
     "wins": 56
    },
    {
@@ -494,7 +494,7 @@
     "avg_odds": 1.95494,
     "clv_beat_close_share": 0.4023,
     "clv_n": 87,
-    "expected_wins": 48.98173,
+    "expected_wins": 48.98172,
     "hidden": false,
     "hit_rate": 0.5977,
     "kelly_profit_units": 24.57987,
@@ -599,7 +599,7 @@
     "avg_odds": 1.67971,
     "clv_beat_close_share": 0.5,
     "clv_n": 34,
-    "expected_wins": 21.29827,
+    "expected_wins": 21.29828,
     "hidden": false,
     "hit_rate": 0.64706,
     "kelly_profit_units": 2.77225,
@@ -617,70 +617,70 @@
   ],
   "selection": [
    {
-    "avg_clv": -0.00091,
-    "avg_edge": 0.07439,
-    "avg_odds": 1.97248,
-    "clv_beat_close_share": 0.41712,
-    "clv_n": 2196,
-    "expected_wins": 1241.11342,
+    "avg_clv": -0.00092,
+    "avg_edge": 0.07445,
+    "avg_odds": 1.97272,
+    "clv_beat_close_share": 0.41754,
+    "clv_n": 2201,
+    "expected_wins": 1243.9961,
     "hidden": false,
-    "hit_rate": 0.48679,
-    "kelly_profit_units": -275.24238,
+    "hit_rate": 0.48751,
+    "kelly_profit_units": -268.70413,
     "key": "Under 2.5",
-    "level_profit_units": -142.824,
+    "level_profit_units": -140.0215,
     "longest_losing_streak": 8,
-    "losses": 1127,
-    "max_drawdown_level_units": 164.3335,
-    "n": 2196,
-    "roi_kelly": -0.06348,
-    "roi_level": -0.06504,
-    "staked_units": 4335.75,
-    "wins": 1069
+    "losses": 1128,
+    "max_drawdown_level_units": 162.754,
+    "n": 2201,
+    "roi_kelly": -0.06177,
+    "roi_level": -0.06362,
+    "staked_units": 4350.25,
+    "wins": 1073
    },
    {
-    "avg_clv": 0.01093,
-    "avg_edge": 0.06423,
-    "avg_odds": 1.86641,
-    "clv_beat_close_share": 0.50175,
-    "clv_n": 857,
-    "expected_wins": 497.25117,
+    "avg_clv": 0.01094,
+    "avg_edge": 0.06422,
+    "avg_odds": 1.86601,
+    "clv_beat_close_share": 0.50233,
+    "clv_n": 858,
+    "expected_wins": 497.91041,
     "hidden": false,
-    "hit_rate": 0.52859,
-    "kelly_profit_units": -13.92488,
+    "hit_rate": 0.52797,
+    "kelly_profit_units": -13.98738,
     "key": "Over 2.5",
-    "level_profit_units": -26.093,
+    "level_profit_units": -27.093,
     "longest_losing_streak": 10,
-    "losses": 404,
+    "losses": 405,
     "max_drawdown_level_units": 38.776,
-    "n": 857,
-    "roi_kelly": -0.00981,
-    "roi_level": -0.03045,
-    "staked_units": 1419.25,
+    "n": 858,
+    "roi_kelly": -0.00985,
+    "roi_level": -0.03158,
+    "staked_units": 1419.75,
     "wins": 453
    }
   ]
  },
  "calibration_ou25": {
-  "actual_over_rate": 0.53354,
+  "actual_over_rate": 0.5338,
   "coin_flip_log_loss": 0.69315,
-  "market_brier": 0.24204,
-  "market_log_loss": 0.67685,
-  "model_brier": 0.24495,
-  "model_log_loss": 0.68284,
-  "n": 10541
+  "market_brier": 0.24199,
+  "market_log_loss": 0.67676,
+  "model_brier": 0.2449,
+  "model_log_loss": 0.68276,
+  "n": 10562
  },
  "counts": {
-  "fixtures": 11113,
+  "fixtures": 11134,
   "insufficient_data": 563,
   "no_odds": 9,
   "reason_edge_too_large": 85,
-  "reason_no_edge": 5739,
+  "reason_no_edge": 5747,
   "reason_no_odds": 2,
   "reason_odds_too_short": 2,
-  "reason_pick": 3053,
-  "reason_prob_below_floor": 1660
+  "reason_pick": 3059,
+  "reason_prob_below_floor": 1667
  },
- "generated_at": "2026-12-22T11:44:53Z",
+ "generated_at": "2026-12-28T13:20:01Z",
  "likely": {
   "by_agreement": [
    {
@@ -695,92 +695,92 @@
     "wins": 39
    },
    {
-    "avg_odds": 1.45187,
-    "expected_hit_rate_bookmaker": 0.65648,
-    "expected_hit_rate_model": 0.63794,
+    "avg_odds": 1.45173,
+    "expected_hit_rate_bookmaker": 0.65654,
+    "expected_hit_rate_model": 0.63801,
     "hidden": false,
-    "hit_rate": 0.66494,
+    "hit_rate": 0.66569,
     "key": "60-70%",
-    "n": 1355,
-    "roi_level": -0.04296,
-    "wins": 901
+    "n": 1361,
+    "roi_level": -0.04207,
+    "wins": 906
    },
    {
-    "avg_odds": 1.6956,
-    "expected_hit_rate_bookmaker": 0.56346,
-    "expected_hit_rate_model": 0.55759,
+    "avg_odds": 1.69551,
+    "expected_hit_rate_bookmaker": 0.56349,
+    "expected_hit_rate_model": 0.55757,
     "hidden": false,
-    "hit_rate": 0.55989,
+    "hit_rate": 0.56024,
     "key": "50-60%",
-    "n": 7605,
-    "roi_level": -0.0633,
-    "wins": 4258
+    "n": 7611,
+    "roi_level": -0.06278,
+    "wins": 4264
    },
    {
-    "avg_odds": 1.9655,
-    "expected_hit_rate_bookmaker": 0.50494,
-    "expected_hit_rate_model": 0.50195,
+    "avg_odds": 1.96578,
+    "expected_hit_rate_bookmaker": 0.50485,
+    "expected_hit_rate_model": 0.50196,
     "hidden": false,
-    "hit_rate": 0.53861,
+    "hit_rate": 0.53871,
     "key": "under 50%",
-    "n": 1528,
-    "roi_level": -0.00311,
-    "wins": 823
+    "n": 1537,
+    "roi_level": -0.00209,
+    "wins": 828
    }
   ],
   "by_market": [
    {
-    "avg_odds": 1.7285,
+    "avg_odds": 1.72855,
     "expected_hit_rate_bookmaker": 0.55986,
-    "expected_hit_rate_model": 0.56019,
+    "expected_hit_rate_model": 0.56017,
     "hidden": false,
-    "hit_rate": 0.56027,
+    "hit_rate": 0.56064,
     "key": "Goals (over/under 2.5)",
-    "n": 9167,
-    "roi_level": -0.05383,
-    "wins": 5136
+    "n": 9186,
+    "roi_level": -0.05315,
+    "wins": 5150
    },
    {
-    "avg_odds": 1.52227,
-    "expected_hit_rate_bookmaker": 0.62026,
-    "expected_hit_rate_model": 0.56386,
+    "avg_odds": 1.5221,
+    "expected_hit_rate_bookmaker": 0.62034,
+    "expected_hit_rate_model": 0.56393,
     "hidden": false,
-    "hit_rate": 0.64504,
+    "hit_rate": 0.64556,
     "key": "Match result (1X2)",
-    "n": 1372,
-    "roi_level": -0.03651,
-    "wins": 885
+    "n": 1374,
+    "roi_level": -0.03588,
+    "wins": 887
    }
   ],
   "overall": {
-   "avg_odds": 1.70165,
-   "expected_hit_rate_bookmaker": 0.56772,
-   "expected_hit_rate_model": 0.56067,
-   "hit_rate": 0.57131,
-   "n": 10539,
-   "roi_level": -0.05158,
-   "wins": 6021
+   "avg_odds": 1.70169,
+   "expected_hit_rate_bookmaker": 0.56773,
+   "expected_hit_rate_model": 0.56066,
+   "hit_rate": 0.57169,
+   "n": 10560,
+   "roi_level": -0.0509,
+   "wins": 6037
   }
  },
  "model_version": "dc-1.0",
  "overall": {
-  "avg_clv": 0.00242,
-  "avg_edge": 0.07154,
-  "avg_odds": 1.9427,
-  "clv_beat_close_share": 0.44088,
-  "clv_n": 3053,
-  "expected_wins": 1738.3646,
-  "hit_rate": 0.49853,
-  "kelly_profit_units": -289.16725,
-  "level_profit_units": -168.917,
+  "avg_clv": 0.00241,
+  "avg_edge": 0.07158,
+  "avg_odds": 1.94279,
+  "clv_beat_close_share": 0.44132,
+  "clv_n": 3059,
+  "expected_wins": 1741.90651,
+  "hit_rate": 0.49886,
+  "kelly_profit_units": -282.6915,
+  "level_profit_units": -167.1145,
   "longest_losing_streak": 8,
-  "losses": 1531,
-  "max_drawdown_level_units": 197.7035,
-  "n": 3053,
-  "roi_kelly": -0.05025,
-  "roi_level": -0.05533,
-  "staked_units": 5755.0,
-  "wins": 1522
+  "losses": 1533,
+  "max_drawdown_level_units": 196.124,
+  "n": 3059,
+  "roi_kelly": -0.04899,
+  "roi_level": -0.05463,
+  "staked_units": 5770.0,
+  "wins": 1526
  },
  "params": {
   "half_life_days": 365,
@@ -789,7 +789,7 @@
  },
  "period": {
   "from": "2025-07-01",
-  "to": "2026-12-22"
+  "to": "2026-12-28"
  },
  "rules": {
   "bankroll_units": 100,
@@ -922,159 +922,159 @@
   },
   {
    "date": "2026-02-08",
-   "level": -62.7135
+   "level": -62.134
   },
   {
    "date": "2026-02-15",
-   "level": -61.957
+   "level": -61.3775
   },
   {
    "date": "2026-02-22",
-   "level": -64.509
+   "level": -63.9295
   },
   {
    "date": "2026-03-01",
-   "level": -68.3215
+   "level": -66.742
   },
   {
    "date": "2026-03-08",
-   "level": -76.513
+   "level": -74.9335
   },
   {
    "date": "2026-03-15",
-   "level": -77.9215
+   "level": -76.342
   },
   {
    "date": "2026-03-22",
-   "level": -84.777
+   "level": -83.1975
   },
   {
    "date": "2026-03-29",
-   "level": -83.9735
+   "level": -82.394
   },
   {
    "date": "2026-04-05",
-   "level": -89.141
+   "level": -87.5615
   },
   {
    "date": "2026-04-12",
-   "level": -84.6445
+   "level": -83.065
   },
   {
    "date": "2026-04-19",
-   "level": -100.634
+   "level": -99.0545
   },
   {
    "date": "2026-04-26",
-   "level": -103.894
+   "level": -102.3145
   },
   {
    "date": "2026-05-03",
-   "level": -114.504
+   "level": -112.9245
   },
   {
    "date": "2026-05-10",
-   "level": -110.2135
+   "level": -108.634
   },
   {
    "date": "2026-05-17",
-   "level": -100.3595
+   "level": -98.78
   },
   {
    "date": "2026-05-24",
-   "level": -100.177
+   "level": -98.5975
   },
   {
    "date": "2026-05-31",
-   "level": -101.3325
+   "level": -99.753
   },
   {
    "date": "2026-08-01",
-   "level": -97.6295
+   "level": -96.05
   },
   {
    "date": "2026-08-09",
-   "level": -95.9
+   "level": -94.3205
   },
   {
    "date": "2026-08-16",
-   "level": -96.5665
+   "level": -94.987
   },
   {
    "date": "2026-08-23",
-   "level": -96.8925
+   "level": -95.313
   },
   {
    "date": "2026-08-30",
-   "level": -104.592
+   "level": -103.0125
   },
   {
    "date": "2026-09-06",
-   "level": -115.1595
+   "level": -113.58
   },
   {
    "date": "2026-09-13",
-   "level": -122.2785
+   "level": -120.699
   },
   {
    "date": "2026-09-20",
-   "level": -122.205
+   "level": -120.6255
   },
   {
    "date": "2026-09-27",
-   "level": -122.113
+   "level": -120.5335
   },
   {
    "date": "2026-10-04",
-   "level": -123.895
+   "level": -122.3155
   },
   {
    "date": "2026-10-11",
-   "level": -111.9755
+   "level": -110.396
   },
   {
    "date": "2026-10-18",
-   "level": -124.375
+   "level": -122.7955
   },
   {
    "date": "2026-10-25",
-   "level": -125.7225
+   "level": -124.143
   },
   {
    "date": "2026-11-01",
-   "level": -143.8415
+   "level": -142.262
   },
   {
    "date": "2026-11-08",
-   "level": -152.413
+   "level": -150.8335
   },
   {
    "date": "2026-11-15",
-   "level": -146.462
+   "level": -144.8825
   },
   {
    "date": "2026-11-22",
-   "level": -161.647
+   "level": -160.0675
   },
   {
    "date": "2026-11-29",
-   "level": -180.8015
+   "level": -179.222
   },
   {
    "date": "2026-12-06",
-   "level": -177.017
+   "level": -175.4375
   },
   {
    "date": "2026-12-13",
-   "level": -178.806
+   "level": -177.2265
   },
   {
    "date": "2026-12-20",
-   "level": -169.217
+   "level": -167.6375
   },
   {
-   "date": "2026-12-21",
-   "level": -168.917
+   "date": "2026-12-26",
+   "level": -167.1145
   }
  ],
  "version": 2,
